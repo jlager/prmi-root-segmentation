@@ -9,6 +9,7 @@ Lightweight training and evaluation scripts for binary root segmentation on the 
 
 ## Training
 - Configure backbone, tile size, and hyperparameters in `config.py`.
+- Assumes torch device is 'mps' (Mac with M1/M2/...); change in `train.py` and `eval.py` if needed.
 - Run `python train.py`. Logs write to `logs/log_model-<backbone>_tile-<size>.csv`; best checkpoints save to `checkpoints/`.
 
 ## Evaluation & Visuals
